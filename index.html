@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eris Store | Belanja Gadget & Gaya Hidup</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .product-card:hover { transform: translateY(-5px); transition: 0.3s; }
+    </style>
+</head>
+<body class="bg-gray-100 font-sans">
+
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-blue-600">ERIS <span class="text-gray-800">STORE</span></h1>
+            <div class="hidden md:flex space-x-6">
+                <a href="#" class="hover:text-blue-600">Beranda</a>
+                <a href="#produk" class="hover:text-blue-600">Produk</a>
+                <a href="#pesan" class="hover:text-blue-600">Hubungi Kami</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-blue-500 text-white py-16 text-center">
+        <h2 class="text-4xl font-bold mb-2">Koleksi Terbaru Eris Store</h2>
+        <p class="text-lg">Produk berkualitas dengan harga terbaik hanya untuk Anda.</p>
+    </header>
+
+    <main id="produk" class="container mx-auto px-4 py-10">
+        <h3 class="text-2xl font-bold mb-8 text-gray-800">Daftar Produk</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-6">
+            
+            <div class="bg-white rounded-lg shadow product-card overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500" alt="Headphone" class="w-full h-48 object-cover">
+                <div class="p-4">
+                    <h4 class="font-semibold text-lg">Eris Audio Pro</h4>
+                    <p class="text-blue-600 font-bold mt-1">Rp 750.000</p>
+                    <p class="text-gray-500 text-sm mt-2">Headphone wireless dengan fitur noise-cancelling premium.</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow product-card overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500" alt="Watch" class="w-full h-48 object-cover">
+                <div class="p-4">
+                    <h4 class="font-semibold text-lg">Eris Smartwatch V2</h4>
+                    <p class="text-blue-600 font-bold mt-1">Rp 1.200.000</p>
+                    <p class="text-gray-500 text-sm mt-2">Pelacak kesehatan pintar dengan layar AMOLED jernih.</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow product-card overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=500" alt="Sneakers" class="w-full h-48 object-cover">
+                <div class="p-4">
+                    <h4 class="font-semibold text-lg">Eris Urban Kicks</h4>
+                    <p class="text-blue-600 font-bold mt-1">Rp 899.000</p>
+                    <p class="text-gray-500 text-sm mt-2">Sepatu kasual dengan bantalan empuk untuk sehari-hari.</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow product-card overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=500" alt="Tablet" class="w-full h-48 object-cover">
+                <div class="p-4">
+                    <h4 class="font-semibold text-lg">Eris Tab Air</h4>
+                    <p class="text-blue-600 font-bold mt-1">Rp 4.500.000</p>
+                    <p class="text-gray-500 text-sm mt-2">Tablet tipis performa tinggi untuk kerja dan hiburan.</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow product-card overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1585333127302-0422e3326de4?w=500" alt="Backpack" class="w-full h-48 object-cover">
+                <div class="p-4">
+                    <h4 class="font-semibold text-lg">Eris Travel Pack</h4>
+                    <p class="text-blue-600 font-bold mt-1">Rp 450.000</p>
+                    <p class="text-gray-500 text-sm mt-2">Tas ransel tahan air dengan kompartemen laptop 15 inch.</p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <section id="pesan" class="bg-white py-16">
+        <div class="container mx-auto px-4 max-w-lg">
+            <div class="border p-8 rounded-xl shadow-lg">
+                <h3 class="text-2xl font-bold mb-6 text-center">Form Pemesanan</h3>
+                <form action="#">
+                    <div class="mb-4">
+                        <label class="block text-gray-700 mb-2">Nama Lengkap</label>
+                        <input type="text" class="w-full border p-2 rounded focus:outline-blue-500" placeholder="Masukkan nama Anda">
+                    </div>
+                    <div class="mb-4">
+                        <label class="block text-gray-700 mb-2">Pilih Produk</label>
+                        <select class="w-full border p-2 rounded focus:outline-blue-500">
+                            <option>Eris Audio Pro</option>
+                            <option>Eris Smartwatch V2</option>
+                            <option>Eris Urban Kicks</option>
+                            <option>Eris Tab Air</option>
+                            <option>Eris Travel Pack</option>
+                        </select>
+                    </div>
+                    <div class="mb-4">
+                        <label class="block text-gray-700 mb-2">Alamat Pengiriman</label>
+                        <textarea class="w-full border p-2 rounded focus:outline-blue-500" rows="3"></textarea>
+                    </div>
+                    <button class="w-full bg-blue-600 text-white font-bold py-3 rounded hover:bg-blue-700 transition">Kirim Pesanan via WhatsApp</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-800 text-white py-6 text-center">
+        <p>&copy; 2024 Eris Store. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
